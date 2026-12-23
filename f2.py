@@ -1,3 +1,1 @@
-a=20
-b=30
-print(a/b)
+print("this is my updated second file")
